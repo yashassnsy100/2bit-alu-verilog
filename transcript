@@ -1,0 +1,51 @@
+# Compile of alu_2bit.v was successful.
+# Compile of alu_tb.v was successful.
+# Compile of alu_2bit.v was successful.
+# Compile of alu_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.alu_tb
+# vsim -gui work.alu_tb 
+# Start time: 20:52:37 on Mar 24,2026
+# Loading work.alu_tb
+# ** Error: (vsim-3033) Instantiation of 'alu_2bit' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /alu_tb File: C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v Line: 10
+#         Searched libraries:
+#             C:/Users/YASHAS S/OneDrive/Desktop/ALU/work
+# Error loading design
+# End time: 20:52:37 on Mar 24,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 8
+add wave -position insertpoint {{`timescale 1ns/1ps}}
+vsim -gui work.alu_tb
+# vsim -gui work.alu_tb 
+# Start time: 20:54:24 on Mar 24,2026
+# Loading work.alu_tb
+# ** Error: (vsim-3033) Instantiation of 'alu_2bit' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /alu_tb File: C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v Line: 10
+#         Searched libraries:
+#             C:/Users/YASHAS S/OneDrive/Desktop/ALU/work
+# Error loading design
+# End time: 20:54:24 on Mar 24,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 1
+# Compile of alu_2bit.v was successful.
+# Compile of alu_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.alu_tb
+# vsim -gui work.alu_tb 
+# Start time: 20:56:49 on Mar 24,2026
+# Loading work.alu_tb
+# Loading work.alu_2bit
+add wave  \
+sim:/alu_tb/sel
+add wave *
+run 100ns
+# A=01 B=10 sel=000 Y=11
+# A=01 B=10 sel=001 Y=11
+# A=01 B=10 sel=010 Y=00
+# A=01 B=10 sel=011 Y=11
+# A=01 B=10 sel=100 Y=11
+# ** Note: $stop    : C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v(28)
+#    Time: 50 ps  Iteration: 0  Instance: /alu_tb
+# Break in Module alu_tb at C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v line 28
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint  \
+sim:/alu_tb/Y
